@@ -1,30 +1,124 @@
 ord,ordklasse,status,betydning,bruk_i_stedet,eksempel
-må,verb,godkjent,krav,,Du må bruke hansker.
+alle,determinativ,godkjent,"hele gruppen, uten unntak",,Alle filene må ha et navn.
+automatisk,adjektiv/adverb,godkjent,uten at brukeren gjør noe,,Programmet lagrer automatisk.
+avtale,verb,godkjent,bli enig med noen på forhånd,,Avtal praksisplassen med kurslederen.
+begrunne,verb,godkjent,gi grunner for et valg eller en påstand,,Begrunn valget med pensum.
+beskjære,verb,godkjent,fjerne kantene av et bilde,,Beskjær skjermbildet.
+beskrive,verb,godkjent,"si hvordan noe er, uten å begrunne",,Beskriv målgruppen.
+bestemme,verb,godkjent,fastsette en verdi eller en regel,,Bestem hvor mange poeng hvert svar gir.
+bruke,verb,godkjent,ta noe i bruk til et formål,,Bruk en løkke.
+bytte,verb,godkjent,gå fra ett alternativ til et annet,,Bytt til liggende format.
 bør,verb,godkjent,anbefaling,,Du bør lagre filen først.
-kan,verb,godkjent,mulighet eller tillatelse,,Du kan bruke begge portene.
-skal,verb,unngå,,må,Du må bruke hansker.
-slå av,verb,godkjent,stoppe strøm eller funksjon med en bryter,,Slå av maskinen.
-slå på,verb,godkjent,starte strøm eller funksjon med en bryter,,Slå på maskinen.
-skru av,verb,unngå,,slå av (bryter) / løsne (skrue),Slå av lampen.
-koble til,verb,godkjent,lage en forbindelse,,Koble til kabelen.
-koble fra,verb,godkjent,bryte en forbindelse,,Koble fra kabelen.
-ta av,verb,godkjent,fjerne en del fra det den sitter på,,Ta av dekselet.
-demontere,verb,unngå,,ta av,Ta av dekselet.
-sette på,verb,godkjent,plassere en del der den hører til,,Sett på dekselet.
-montere,verb,unngå,,sette på,Sett på dekselet.
-kontrollere,verb,godkjent,undersøke om noe er riktig,,Kontroller trykket.
-sjekke,verb,unngå,,kontrollere,Kontroller trykket.
-påse,verb,unngå,,kontrollere,Kontroller at ventilen er stengt.
-foreta,verb,unngå,,bruk hovedverbet,Rengjør filteret.
-hvis,subjunksjon,godkjent,innleder en betingelse,,"Hvis lampen blinker, slå av maskinen."
-dersom,subjunksjon,unngå,,hvis,"Hvis lampen blinker, slå av maskinen."
-når,subjunksjon,godkjent,på det tidspunktet noe skjer,,"Når lampen lyser, åpne døren."
-eventuelt,adverb,unngå,,hvis,"Hvis filteret er skittent, rengjør filteret."
-utvikle,verb,godkjent,planlegge og lage noe nytt,,Utvikle et undervisningsopplegg.
-gjennomføre,verb,godkjent,utføre noe som er planlagt,,Gjennomfør undervisningsopplegget.
+dele,verb,godkjent,gi andre tilgang til noe,,Del dokumentet med gruppen.
+dele inn,verb,godkjent,fordele i grupper eller deler,,Del inn klassen i grupper.
+delta,verb,godkjent,være med på en aktivitet,,Delta i diskusjonen.
+deretter,adverb,godkjent,som neste handling,,Velg bildet. Klikk deretter på Beskjær.
+dobbeltklikke,verb,godkjent,klikke to ganger raskt med venstre museknapp,,Dobbeltklikk på bildet.
+dokumentere,verb,godkjent,vise med tekst eller bilder hvordan noe ble laget,,Dokumenter prototypen med tre bilder.
+dra,verb,godkjent,flytte noe mens museknappen er trykket ned,,Dra kanten mot høyre.
+én av,uttrykk,godkjent,nøyaktig ett av flere alternativer,,Velg én av oppgavene.
+endre,verb,godkjent,gjøre noe annerledes,,Endre skriftstørrelsen til 12.
+enten … eller,konjunksjon,godkjent,nøyaktig ett av to alternativer,,Lever enten en video eller et notat.
+erstatte,verb,godkjent,bruke noe i stedet for noe annet,,Erstatt bildet med en tabell.
+etter,preposisjon,godkjent,senere enn,,Skriv notatet etter undervisningen.
 evaluere,verb,godkjent,"vurdere hva som fungerte, og hva som bør endres",,Evaluer undervisningsopplegget.
-reflektere over,verb,godkjent,forklare og begrunne valg og erfaringer med fagstoff,,Reflekter over valgene dine.
+flytte,verb,godkjent,gi noe en ny plass,,Flytt bildet til side 2.
+foreslå,verb,godkjent,legge fram en mulig løsning,,Foreslå to forbedringer.
+forklare,verb,godkjent,si hvordan eller hvorfor noe er slik,,Forklar hvordan programmet virker.
+fra og med,uttrykk,godkjent,starter med det som er nevnt,,Sett inn sidetall fra og med side 3.
+følge,verb,godkjent,gjøre som en regel eller plan sier,,Følg APA 7.
+før,preposisjon/subjunksjon,godkjent,tidligere enn,,Lagre filen før du lukker programmet.
+først,adverb,godkjent,før alle andre handlinger,,Lagre filen først.
+første,adjektiv,godkjent,nummer én i en rekke,,Slett den første raden.
+gi,verb,godkjent,la noen få noe,,Gi tilbakemelding til gruppen.
+gjennomføre,verb,godkjent,utføre noe som er planlagt,,Gjennomfør undervisningsopplegget.
+gjenta,verb,godkjent,gjøre det samme en gang til,,Gjenta trinn 2 for hver figur.
+hver,determinativ,godkjent,én og én i en gruppe,,Gi tilbakemelding til hver student.
+hvis,subjunksjon,godkjent,innleder en betingelse,,"Hvis lampen blinker, slå av maskinen."
+høyreklikke,verb,godkjent,klikke én gang med høyre museknapp,,Høyreklikk på punktet.
+ikke,adverb,godkjent,gjør setningen negativ,,Ikke lukk vinduet.
+inneholde,verb,godkjent,ha noe som en del av innholdet,,Planen må inneholde læringsmål.
+innen,preposisjon,godkjent,ikke senere enn,,Lever notatet innen fredag kl. 12.00.
+justere,verb,godkjent,gjøre små endringer til noe passer,,Juster aksene.
+kan,verb,godkjent,mulighet eller tillatelse,,Du kan bruke begge portene.
+klikke,verb,godkjent,trykke én gang med venstre museknapp,,Klikk på Lagre.
+koble fra,verb,godkjent,bryte en forbindelse,,Koble fra kabelen.
+koble til,verb,godkjent,lage en forbindelse,,Koble til kabelen.
+kombinere,verb,godkjent,sette sammen to eller flere ting,,Kombiner to figurer.
+kontrollere,verb,godkjent,undersøke om noe er riktig,,Kontroller trykket.
+kopiere,verb,godkjent,lage en lik utgave uten å fjerne originalen,,Kopier lenken.
+krysse av for,verb,godkjent,velge en avkryssingsboks,,Kryss av for Skriv ut.
+lage,verb,godkjent,få noe til å bli til,,Lag en liste med navn.
+lagre,verb,godkjent,ta vare på en fil eller en endring,,Lagre dokumentet.
+laste ned,verb,godkjent,hente en fil fra en nettside til egen enhet,,Last ned malen.
+laste opp,verb,godkjent,sende en fil fra egen enhet til en nettside,,Last opp videoen.
+legge ved,verb,godkjent,sende med en ekstra fil,,Legg ved undervisningsplanen.
 levere,verb,godkjent,sende inn et arbeid til vurdering,,Lever notatet som en Word-fil.
+lime inn,verb,godkjent,sette inn noe du har kopiert,,Lim inn lenken i dokumentet.
+logge inn,verb,godkjent,få tilgang med brukernavn og passord,,Logg inn i Canvas.
+lukke,verb,godkjent,"avslutte visningen av en fil, et program eller en meny",,Lukk vinduet.
+løse,verb,godkjent,finne et svar på en oppgave eller et problem,,Løs én av oppgavene.
+med,preposisjon,godkjent,"ved å bruke, eller sammen med",,Lag figuren med GeoGebra.
+mellom,preposisjon,godkjent,fra den ene grensen til den andre,,Videoen må vare mellom 5 og 10 minutter.
+merke,verb,godkjent,velge tekst eller celler før du endrer dem,,Merk hele avsnittet.
+minst,adverb,godkjent,dette tallet eller mer,,Bruk minst to kilder.
+muntlig,adjektiv,godkjent,med tale,,Gi en muntlig tilbakemelding.
+må,verb,godkjent,krav,,Du må bruke hansker.
+når,subjunksjon,godkjent,på det tidspunktet noe skjer,,"Når lampen lyser, åpne døren."
+oppdatere,verb,godkjent,hente inn de nyeste endringene,,Oppdater innholdsfortegnelsen.
+plassere,verb,godkjent,sette noe på et bestemt sted,,Plasser pekeren mellom kolonnene.
+presentere,verb,godkjent,vise og forklare et arbeid for andre,,Presenter prototypen for klassen.
+reflektere over,verb,godkjent,forklare og begrunne valg og erfaringer med fagstoff,,Reflekter over valgene dine.
+registrere,verb,godkjent,skrive data inn i et system,,Registrer navnet på spilleren.
+se gjennom,verb,godkjent,se eller lese alt fra start til slutt,,Se gjennom videoen.
+sette inn,verb,godkjent,plassere noe nytt i et dokument,,Sett inn sidetall.
+sette på,verb,godkjent,plassere en del der den hører til,,Sett på dekselet.
+skriftlig,adjektiv,godkjent,med tekst,,Lever en skriftlig rapport.
+skrive,verb,godkjent,uttrykke noe i tekst,,Skriv et notat.
+skrive ut,verb,godkjent,lage en papirutgave med en skriver,,Skriv ut arket.
+slette,verb,godkjent,fjerne data eller innhold,,Slett den tomme raden.
+slå av,verb,godkjent,"stoppe strøm, funksjon eller innstilling",,Slå av maskinen.
+slå på,verb,godkjent,"starte strøm, funksjon eller innstilling",,Slå på lyden.
+søke etter,verb,godkjent,lete med søkeord,,Søk etter filen.
+ta av,verb,godkjent,fjerne en del fra det den sitter på,,Ta av dekselet.
+til slutt,uttrykk,godkjent,etter alle andre handlinger,,Oppdater innholdsfortegnelsen til slutt.
+ulik,adjektiv,godkjent,ikke lik,,Bruk tre ulike farger.
+utvikle,verb,godkjent,planlegge og lage noe nytt,,Utvikle et undervisningsopplegg.
+vare,verb,godkjent,ha en bestemt lengde i tid,,Presentasjonen må vare 10–15 minutter.
+velge,verb,godkjent,ta ut ett eller flere alternativer,,Velg et fag.
+vente,verb,godkjent,ikke gjøre noe før en betingelse er oppfylt,,Vent til lampen lyser.
+vise,verb,godkjent,gjøre noe synlig,,Vis formlene.
+åpne,verb,godkjent,"gjøre en fil, et program eller en meny synlig og klar til bruk",,Åpne dokumentet.
+ca.,forkortelse,unngå,,et tall eller et intervall,Videoen må vare 9–11 minutter.
+demontere,verb,unngå,,ta av,Ta av dekselet.
+den enkelte,uttrykk,unngå,,hver,Gi tilbakemelding til hver student.
+dersom,subjunksjon,unngå,,hvis,"Hvis lampen blinker, slå av maskinen."
+effektiv,adjektiv,unngå,,et krav som kan kontrolleres,Bruk en løkke i stedet for å gjenta koden.
+eventuelt,adverb,unngå,,hvis / kan,"Hvis filteret er skittent, rengjør filteret."
+evt.,forkortelse,unngå,,hvis / kan,Du kan legge ved bilder.
+f.o.m.,forkortelse,unngå,,fra og med,Sett inn topptekst fra og med side 3.
+foreta,verb,unngå,,bruk hovedverbet,Rengjør filteret.
+funksjonell,adjektiv,unngå,,et krav som kan kontrolleres,Programmet må vise riktig areal.
+generere,verb,unngå,,lage,Programmet lager en figur.
+hensiktsmessig,adjektiv,unngå,,bør,Du bør bruke smale marger.
+husk å,uttrykk,unngå,,imperativ,Sett inn aksetitler.
+inkludert,uttrykk,unngå,,for eksempel / må også,Du må også legge ved bilder.
+input,substantiv,unngå,,inndata,Bruk vinkelen som inndata.
+kombinert med,uttrykk,unngå,,og,Lever kursbevis og selvevaluering.
+legge inn,verb,unngå,,sette inn (dokument) / registrere (data),Registrer navnet.
+legge til,verb,unngå,,sette inn / lage,Sett inn sidetall.
+leservennlig,adjektiv,unngå,,et krav som kan kontrolleres,Vis hvert rom på en egen linje.
 med utgangspunkt i,uttrykk,unngå,,bruk … som grunnlag,Bruk læreplanen som grunnlag.
+mest mulig,uttrykk,unngå,,et tall eller en konkret handling,Bruk smale marger.
+montere,verb,unngå,,sette på,Sett på dekselet.
+NB!,forkortelse,unngå,,skriv kravet før trinnet det gjelder,Slå av fullskjerm. Ta deretter skjermbildet.
 om lag,uttrykk,unngå,,et tall eller et intervall,Skriv 900–1100 ord.
-evt.,forkortelse,unngå,,kan / hvis,Du kan legge ved bilder.
+påse,verb,unngå,,kontrollere,Kontroller at ventilen er stengt.
+sjekke,verb,unngå,,kontrollere,Kontroller trykket.
+skal,verb,unngå,,må,Du må bruke hansker.
+skru av,verb,unngå,,slå av (bryter) / løsne (skrue),Slå av lampen.
+så … som mulig,uttrykk,unngå,,et krav som kan kontrolleres,Bruk maks 20 ord per setning.
+ta utgangspunkt i,uttrykk,unngå,,bruk … som grunnlag,Bruk koden fra del 1 som grunnlag.
+uansett,adverb,unngå,,alle / hver,Alle oppgavene har samme krav.
+ved hjelp av,uttrykk,unngå,,med / bruk,Lag programmet med Scratch.
+ved å,uttrykk,unngå,,skriv handlingene i rekkefølge,Dobbeltklikk på bildet. Velg deretter Beskjær.

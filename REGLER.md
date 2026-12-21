@@ -1,6 +1,6 @@
 # Regler
 
-Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
+Versjon 0.3. Hver regel har et fast nummer, slik at du kan vise til den.
 
 ## 1. Ord
 
@@ -15,6 +15,20 @@ Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
 - Skriv: trykkventilen på hydraulikkpumpa
 
 **1.5 Behandle partikkelverb som egne ord.** «Slå av» og «slå på» er to oppslag. La verb og partikkel stå så nær hverandre som mulig.
+
+**1.6 Skriv om når et sammensatt ord kan bety to ting.**
+- Ikke: studentevaluering
+- Skriv: studentene evaluerer kurset
+
+**1.7 Bruk den løse formen av verb.**
+- Ikke: frakoble
+- Skriv: koble fra
+
+**1.8 Ikke lag nye sammensetninger når en kort forklaring er tydeligere.**
+- Ikke: vedleggsinnleveringsfrist
+- Skriv: frist for å levere vedlegg
+
+**1.9 Bruk kortformen av et sammensatt ord bare når den viser til én ting.** «Planen» er tydelig når teksten har én plan. Skriv «undervisningsplanen» når teksten også har en fremdriftsplan.
 
 ## 2. Krav og muligheter
 
@@ -50,6 +64,18 @@ Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
 **3.7 Bruk «du» om leseren.** Definer hvem «du» er hvis teksten gjelder flere enn én person.
 - «I denne teksten betyr «du» også gruppen.»
 
+**3.8 Bruk en liste når en setning har både «og» og «eller».**
+- Ikke: Lever eksamensresultat eller kursbevis og selvevaluering.
+- Skriv:
+
+  Lever dette:
+  1. eksamensresultat eller kursbevis
+  2. selvevaluering
+
+**3.9 Ikke bruk skråstrek eller parentes for å vise alternativer.**
+- Ikke: og/eller, spillere/lag, svar(ene)
+- Skriv: spillere eller lag
+
 ## 4. Instruksjoner
 
 **4.1 Skriv instruksjoner i imperativ.** «Løsne skruen.»
@@ -59,6 +85,26 @@ Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
 **4.3 Skriv betingelsen først.** «Hvis lampen blinker, slå av maskinen.»
 
 **4.4 Skriv trinnene i den rekkefølgen leseren gjør dem.** Bruk nummerert liste ved tre eller flere trinn.
+
+**4.5 Skriv hele veien i menyen, med de samme navnene som i programmet.**
+- Ikke: Slå på støttelinjer.
+- Skriv: Åpne fanen **Sideoppsett**. Kryss av for **Skriv ut** under **Støttelinjer**.
+
+**4.6 Skriv krav som gjelder hele oppgaven, før det første trinnet.**
+- Ikke:
+
+  1. Åpne dokumentet.
+  2. Endre overskriftene.
+  3. Lagre dokumentet.
+
+  Du må bruke stiler i hele oppgaven.
+- Skriv:
+
+  Du må bruke stiler i hele oppgaven.
+
+  1. Åpne dokumentet.
+  2. Endre overskriftene.
+  3. Lagre dokumentet.
 
 ## 5. Advarsler
 
@@ -73,11 +119,32 @@ Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
 - Ikke: Reflekter over undervisningen.
 - Skriv: Reflekter over undervisningen. Forklar to valg du tok, og begrunn valgene med fagstoff.
 
-**6.2 Skriv mengder som et tall eller et intervall.**
+**6.2 Skriv mengder som et tall, et intervall eller et tall med fast avvik.**
 - Ikke: om lag 1000 ord
 - Skriv: 900–1100 ord
+- Eller: 1000 ord +/- 10 %
 
 **6.3 Bruk en tabell når kravene er ulike for ulike lesere.**
+
+**6.4 Skriv krav som kan kontrolleres.**
+- Ikke: Koden må være effektiv.
+- Skriv: Bruk en løkke i stedet for å gjenta samme kode.
+
+**6.5 Skriv hvem som handler, og ha én aktør per liste.**
+- Ikke:
+
+  Brukeren skal kunne:
+  1. velge størrelse på figuren
+  2. gi informasjon tilbake til brukeren
+- Skriv:
+
+  Brukeren gjør dette:
+  1. velger størrelse på figuren
+  2. velger farge på figuren
+
+  Programmet gjør dette:
+  1. lager figuren
+  2. viser antall sider og størrelsen på vinklene
 
 ## Åpne spørsmål
 

@@ -3,7 +3,7 @@
 Et kontrollert språk for instruksjoner og tekniske tekster på norsk bokmål.
 Målet er tekster som bare kan forstås på én måte.
 
-**Status:** tidlig utkast (0.2). Regler og ordliste er forslag og kan bli endret.
+**Status:** tidlig utkast (0.3). Regler og ordliste er forslag og kan bli endret.
 
 ## Innhold
 
@@ -18,7 +18,7 @@ Målet er tekster som bare kan forstås på én måte.
 1. Skriv teksten.
 2. Kontroller teksten mot reglene.
 3. Slå opp verb og småord i ordlisten.
-4. Mangler et ord? Legg det til med én betydning og et eksempel.
+4. Mangler et ord? Skriv ordet i ordlisten med én betydning og et eksempel.
 
 Du kan også gi `REGLER.md` og `ordliste.csv` til en KI-modell og be den skrive om en tekst. Kontroller alltid at meningen er den samme.
 
