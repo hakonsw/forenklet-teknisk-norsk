@@ -29,3 +29,7 @@ Klarspråk gir råd som du tilpasser til mottakeren. Dette prosjektet har faste 
 ## Forholdet til ASD-STE100
 
 Prosjektet er inspirert av ideen bak ASD-STE100 Simplified Technical English, men er uavhengig og ikke godkjent av ASD. Regler, ordliste og eksempler er skrevet fra bunnen av for norsk. Ikke legg inn tekst eller ordbokoppslag fra ASD-STE100, som er opphavsrettslig beskyttet.
+
+## Lisens
+
+Innholdet er lisensiert under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.no). Du kan bruke, endre og dele det hvis du krediterer «hakonsw, Forenklet teknisk norsk», lenker til lisensen og sier fra om endringer. Hele lisensteksten står i [LICENSE](LICENSE).
