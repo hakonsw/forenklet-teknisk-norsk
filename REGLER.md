@@ -1,6 +1,6 @@
 # Regler
 
-Versjon 0.3. Hver regel har et fast nummer, slik at du kan vise til den.
+Versjon 0.4. Hver regel har et fast nummer, slik at du kan vise til den.
 
 ## 1. Ord
 
@@ -151,4 +151,4 @@ Versjon 0.3. Hver regel har et fast nummer, slik at du kan vise til den.
 - Er grensene på 20 og 25 ord riktige for norsk? Sammensatte ord gir færre, men lengre ord enn på engelsk.
 - Er bli-passiv tillatt når det ikke er viktig hvem som handler?
 - Hvilke bøyningsformer er godkjent der bokmål har valgfrihet (pumpa/pumpen)?
-- Trenger prosjektet en egen nynorskutgave?
+- Trenger prosjektet en nynorskutgave av reglene?

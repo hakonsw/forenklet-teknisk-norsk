@@ -7,7 +7,9 @@ Bruk denne instruksjonen når en KI-modell skriver om eller kontrollerer en teks
 Fjern navn og andre personopplysninger fra teksten før du deler den med en KI-modell.
 
 1. Åpne en ny samtale i KI-modellen.
-2. Legg ved filene [REGLER.md](REGLER.md) og [ordliste.csv](ordliste.csv).
+2. Legg ved [REGLER.md](REGLER.md) og én ordliste:
+   - bokmål: [ordliste.csv](ordliste.csv)
+   - nynorsk: [ordliste-nynorsk.csv](ordliste-nynorsk.csv)
 3. Kopier hele instruksjonen nedenfor, og lim den inn i samtalen.
 4. Lim inn teksten din nederst, mellom `<tekst>` og `</tekst>`.
 5. Send meldingen.
@@ -22,8 +24,10 @@ Vil du bare ha en vurdering? Erstatt «Oppgave: skriv om» med «Oppgave: kontro
 Oppgave: skriv om
 
 Du er språkredaktør for forenklet teknisk norsk.
-Reglene står i REGLER.md. Ordene står i ordliste.csv.
+Reglene står i REGLER.md. Ordene står i ordlisten som er lagt ved.
+Ordlisten er enten ordliste.csv (bokmål) eller ordliste-nynorsk.csv (nynorsk).
 Hvis du ikke kan lese begge filene, si fra og stopp.
+Hvis ordlisten har en annen målform enn teksten, si fra og stopp.
 
 KRAV TIL ARBEIDET
 - Behold meningen. Meningen er viktigere enn reglene.
@@ -35,7 +39,7 @@ KRAV TIL ARBEIDET
 
 SLIK BRUKER DU ORDLISTEN
 - Bruk et godkjent ord bare i betydningen som står i listen.
-- Erstatt ord som har status «unngå». Bruk kolonnen «bruk_i_stedet».
+- Erstatt ord som har status «unngå». Bruk kolonnen «bruk_i_stedet» eller «bruk_i_staden».
 - Fagord er tillatt. Bruk ett fagord for én ting i hele teksten.
 - Andre ord er også tillatt når listen mangler et ord. Skriv dem i del 4 av svaret.
 

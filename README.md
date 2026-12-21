@@ -1,16 +1,17 @@
 # Forenklet teknisk norsk (arbeidstittel)
 
-Et kontrollert språk for instruksjoner og tekniske tekster på norsk bokmål.
+Et kontrollert språk for instruksjoner og tekniske tekster på norsk. Reglene er skrevet på bokmål. Ordlisten finnes på bokmål og nynorsk.
 Målet er tekster som bare kan forstås på én måte.
 
-**Status:** tidlig utkast (0.3). Regler og ordliste er forslag og kan bli endret.
+**Status:** tidlig utkast (0.4). Regler og ordliste er forslag og kan bli endret.
 
 ## Innhold
 
 | Fil | Innhold |
 | --- | --- |
 | [REGLER.md](REGLER.md) | Skriveregler med nummer |
-| [ordliste.csv](ordliste.csv) | Godkjente ord og ord du må unngå |
+| [ordliste.csv](ordliste.csv) | Godkjente ord og ord du må unngå, bokmål |
+| [ordliste-nynorsk.csv](ordliste-nynorsk.csv) | Godkjente ord og ord du må unngå, nynorsk (utkast) |
 | [EKSEMPLER.md](EKSEMPLER.md) | Tekster før og etter omskriving |
 | [KI-INSTRUKSJON.md](KI-INSTRUKSJON.md) | Instruksjon som du limer inn i en KI-modell |
 
