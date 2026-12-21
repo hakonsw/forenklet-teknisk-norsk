@@ -1,0 +1,22 @@
+ord,ordklasse,status,betydning,bruk_i_stedet,eksempel
+må,verb,godkjent,krav,,Du må bruke hansker.
+bør,verb,godkjent,anbefaling,,Du bør lagre filen først.
+kan,verb,godkjent,mulighet eller tillatelse,,Du kan bruke begge portene.
+skal,verb,unngå,,må,Du må bruke hansker.
+slå av,verb,godkjent,stoppe strøm eller funksjon med en bryter,,Slå av maskinen.
+slå på,verb,godkjent,starte strøm eller funksjon med en bryter,,Slå på maskinen.
+skru av,verb,unngå,,slå av (bryter) / løsne (skrue),Slå av lampen.
+koble til,verb,godkjent,lage en forbindelse,,Koble til kabelen.
+koble fra,verb,godkjent,bryte en forbindelse,,Koble fra kabelen.
+ta av,verb,godkjent,fjerne en del fra det den sitter på,,Ta av dekselet.
+demontere,verb,unngå,,ta av,Ta av dekselet.
+sette på,verb,godkjent,plassere en del der den hører til,,Sett på dekselet.
+montere,verb,unngå,,sette på,Sett på dekselet.
+kontrollere,verb,godkjent,undersøke om noe er riktig,,Kontroller trykket.
+sjekke,verb,unngå,,kontrollere,Kontroller trykket.
+påse,verb,unngå,,kontrollere,Kontroller at ventilen er stengt.
+foreta,verb,unngå,,bruk hovedverbet,Rengjør filteret.
+hvis,subjunksjon,godkjent,innleder en betingelse,,"Hvis lampen blinker, slå av maskinen."
+dersom,subjunksjon,unngå,,hvis,"Hvis lampen blinker, slå av maskinen."
+når,subjunksjon,godkjent,på det tidspunktet noe skjer,,"Når lampen lyser, åpne døren."
+eventuelt,adverb,unngå,,hvis,"Hvis filteret er skittent, rengjør filteret."

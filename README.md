@@ -1,2 +1,31 @@
-# forenklet-teknisk-norsk
-selvlaget norsk versjon av asd-ste100
+# Forenklet teknisk norsk (arbeidstittel)
+
+Et kontrollert språk for instruksjoner og tekniske tekster på norsk bokmål.
+Målet er tekster som bare kan forstås på én måte.
+
+**Status:** tidlig utkast (0.1). Regler og ordliste er forslag og kan bli endret.
+
+## Innhold
+
+| Fil | Innhold |
+| --- | --- |
+| [REGLER.md](REGLER.md) | Skriveregler med nummer |
+| [ordliste.csv](ordliste.csv) | Godkjente ord og ord du må unngå |
+| [EKSEMPLER.md](EKSEMPLER.md) | Tekster før og etter omskriving |
+
+## Slik bruker du det
+
+1. Skriv teksten.
+2. Kontroller teksten mot reglene.
+3. Slå opp verb og småord i ordlisten.
+4. Mangler et ord? Legg det til med én betydning og et eksempel.
+
+Du kan også gi `REGLER.md` og `ordliste.csv` til en KI-modell og be den skrive om en tekst. Kontroller alltid at meningen er den samme.
+
+## Forskjellen fra klarspråk
+
+Klarspråk gir råd som du tilpasser til mottakeren. Dette prosjektet har faste regler og en ordliste, slik at to personer kan kontrollere samme tekst og komme til samme resultat.
+
+## Forholdet til ASD-STE100
+
+Prosjektet er inspirert av ideen bak ASD-STE100 Simplified Technical English, men er uavhengig og ikke godkjent av ASD. Regler, ordliste og eksempler er skrevet fra bunnen av for norsk. Ikke legg inn tekst eller ordbokoppslag fra ASD-STE100, som er opphavsrettslig beskyttet.
