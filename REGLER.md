@@ -1,6 +1,6 @@
 # Regler
 
-Versjon 0.1. Hver regel har et fast nummer, slik at du kan vise til den.
+Versjon 0.2. Hver regel har et fast nummer, slik at du kan vise til den.
 
 ## 1. Ord
 
@@ -47,6 +47,9 @@ Versjon 0.1. Hver regel har et fast nummer, slik at du kan vise til den.
 
 **3.6 Gjenta substantivet når «den», «det» eller «de» kan vise til flere ting.**
 
+**3.7 Bruk «du» om leseren.** Definer hvem «du» er hvis teksten gjelder flere enn én person.
+- «I denne teksten betyr «du» også gruppen.»
+
 ## 4. Instruksjoner
 
 **4.1 Skriv instruksjoner i imperativ.** «Løsne skruen.»
@@ -63,6 +66,18 @@ Versjon 0.1. Hver regel har et fast nummer, slik at du kan vise til den.
 
 **5.2 Skriv først hva leseren må gjøre eller unngå. Skriv deretter hvorfor.**
 - «Ikke ta på platen. Platen er varm og kan gi brannskader.»
+
+## 6. Oppgaver og krav
+
+**6.1 Definer oppgaveverb.** Forklar hva leseren må vise når du bruker verb som «evaluer» og «reflekter over». Forklaringen kan stå i teksten eller i ordlisten.
+- Ikke: Reflekter over undervisningen.
+- Skriv: Reflekter over undervisningen. Forklar to valg du tok, og begrunn valgene med fagstoff.
+
+**6.2 Skriv mengder som et tall eller et intervall.**
+- Ikke: om lag 1000 ord
+- Skriv: 900–1100 ord
+
+**6.3 Bruk en tabell når kravene er ulike for ulike lesere.**
 
 ## Åpne spørsmål
 

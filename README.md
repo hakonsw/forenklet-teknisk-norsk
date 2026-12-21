@@ -3,7 +3,7 @@
 Et kontrollert språk for instruksjoner og tekniske tekster på norsk bokmål.
 Målet er tekster som bare kan forstås på én måte.
 
-**Status:** tidlig utkast (0.1). Regler og ordliste er forslag og kan bli endret.
+**Status:** tidlig utkast (0.2). Regler og ordliste er forslag og kan bli endret.
 
 ## Innhold
 
