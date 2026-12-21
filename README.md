@@ -12,6 +12,7 @@ Målet er tekster som bare kan forstås på én måte.
 | [REGLER.md](REGLER.md) | Skriveregler med nummer |
 | [ordliste.csv](ordliste.csv) | Godkjente ord og ord du må unngå |
 | [EKSEMPLER.md](EKSEMPLER.md) | Tekster før og etter omskriving |
+| [KI-INSTRUKSJON.md](KI-INSTRUKSJON.md) | Instruksjon som du limer inn i en KI-modell |
 
 ## Slik bruker du det
 
@@ -20,7 +21,7 @@ Målet er tekster som bare kan forstås på én måte.
 3. Slå opp verb og småord i ordlisten.
 4. Mangler et ord? Skriv ordet i ordlisten med én betydning og et eksempel.
 
-Du kan også gi `REGLER.md` og `ordliste.csv` til en KI-modell og be den skrive om en tekst. Kontroller alltid at meningen er den samme.
+Du kan også bruke en KI-modell. Følg [KI-INSTRUKSJON.md](KI-INSTRUKSJON.md). Kontroller alltid at meningen er den samme.
 
 ## Forskjellen fra klarspråk
 
