@@ -17,7 +17,7 @@ Målet er tekster som bare kan forstås på én måte.
 
 ## Slik bruker du det
 
-1. Svar på spørsmålene i del 0 i reglene: Hvem leser teksten, og hva skal de gjøre?
+1. Svar på spørsmålene i del 0 i reglene: Hvem leser teksten, og hva må leseren gjøre?
 2. Skriv teksten.
 3. Kontroller teksten mot reglene.
 4. Slå opp verb og småord i ordlisten.

@@ -4,10 +4,10 @@ Versjon 0.5. Hver regel har et fast nummer, slik at du kan vise til den.
 
 ## 0. Før du skriver
 
-**0.1 Skriv ned hvem som skal lese teksten.**
+**0.1 Skriv ned hvem som leser teksten.**
 - Eksempel: lærerstudenter i første studieår
 
-**0.2 Skriv ned hva leseren skal gjøre etter å ha lest teksten.** Ta bare med det leseren trenger for å gjøre dette.
+**0.2 Skriv ned hva leseren må gjøre etter å ha lest teksten.** Ta bare med det leseren trenger for å gjøre dette.
 - Eksempel: levere en video og en lenke til programmet innen fristen
 
 **0.3 Bruk svarene til å kontrollere teksten.** Stryk det som ikke hjelper leseren med å gjøre oppgaven. Legg det i et vedlegg hvis det må være med.
