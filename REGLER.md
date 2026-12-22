@@ -1,6 +1,16 @@
 # Regler
 
-Versjon 0.4. Hver regel har et fast nummer, slik at du kan vise til den.
+Versjon 0.5. Hver regel har et fast nummer, slik at du kan vise til den.
+
+## 0. Før du skriver
+
+**0.1 Skriv ned hvem som skal lese teksten.**
+- Eksempel: lærerstudenter i første studieår
+
+**0.2 Skriv ned hva leseren skal gjøre etter å ha lest teksten.** Ta bare med det leseren trenger for å gjøre dette.
+- Eksempel: levere en video og en lenke til programmet innen fristen
+
+**0.3 Bruk svarene til å kontrollere teksten.** Stryk det som ikke hjelper leseren med å gjøre oppgaven. Legg det i et vedlegg hvis det må være med.
 
 ## 1. Ord
 
@@ -145,6 +155,28 @@ Versjon 0.4. Hver regel har et fast nummer, slik at du kan vise til den.
   Programmet gjør dette:
   1. lager figuren
   2. viser antall sider og størrelsen på vinklene
+
+## 7. Oppbygning
+
+**7.1 Bruk den samme rekkefølgen i tekster av samme type.** Arbeidskrav har denne rekkefølgen:
+
+1. Oppgave: hva leseren må gjøre
+2. Levering: hva leseren må levere
+3. Krav: omfang, format og andre krav
+4. Vurdering: hva arbeidet blir vurdert etter
+5. Frist og sted: dato, klokkeslett og hvor leseren leverer
+
+Bakgrunn kan stå først hvis leseren trenger den for å forstå oppgaven.
+
+**7.2 Skriv overskrifter som sier hva avsnittet handler om.**
+- Ikke: Informasjon
+- Skriv: Dette må du levere
+
+**7.3 Skriv hvert krav bare én gang.** Hvis kravet må stå flere steder, vis til stedet der kravet står.
+
+**7.4 Skriv det viktigste først.** Frist og krav som kan gi ikke godkjent, må leseren finne uten å lese hele teksten.
+
+**7.5 Legg tilleggsstoff i et eget avsnitt eller et vedlegg.** Tilleggsstoff er stoff som leseren ikke trenger for å gjøre oppgaven, for eksempel lovtekst, bakgrunn og ekstra lesestoff.
 
 ## Åpne spørsmål
 
